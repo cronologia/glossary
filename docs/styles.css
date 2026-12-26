@@ -154,8 +154,10 @@ ol.references a:hover { text-decoration: underline; }
 
 /* Language switcher (i18n) — adopted verbatim from the cronologia/core template */
 .lang-switch { float: right; display: flex; gap: .35rem; align-items: center; font-size: .8rem; font-weight: 700; }
-.lang-switch a { color: var(--muted); text-decoration: none; padding: .1rem .3rem; border-radius: 3px; }
-.lang-switch a:hover { color: var(--accent); background: var(--accent-soft); }
+/* The links sit on the coloured header, so they take its own text colour
+   (core#144). */
+.lang-switch a { color: inherit; text-decoration: none; padding: .1rem .3rem; border-radius: 3px; }
+.lang-switch a:hover, .lang-switch a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
 .lang-switch .lang-current { color: var(--accent-dark); background: var(--accent-soft); padding: .1rem .3rem; border-radius: 3px; }
 
 /* Machine-translation disclaimer (non-English pages) */
@@ -195,7 +197,7 @@ ol.references a:hover { text-decoration: underline; }
   a { color: var(--accent-hi); }
   .site-nav a { color: #e8e6e1; }
   .facts dt, .flag, .related-link a, sup.cite a, ol.references a, .archive-link:hover,
-  .lang-switch a:hover, .lang-switch .lang-current, .party-link a { color: var(--accent-hi); }
+  .lang-switch .lang-current, .party-link a { color: var(--accent-hi); }
   .glossary-link { color: var(--accent-hi); border-bottom-color: var(--accent-hi); }
   .notice-attribution { background: #2a2416; }
   .i18n-disclaimer { background: #2a2416; border-bottom-color: #4a3d1f; color: #e3cf8f; }
