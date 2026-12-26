@@ -51,8 +51,8 @@ Two audiences at once, which shapes the register:
 
 ## Current contents and scale
 
-`data/glossary.json` carries **34 terms** and **43 references** (last updated
-2026-07-20; 19 terms also record `variants` — alternate spellings, translations
+`data/glossary.json` carries **34 terms** and **53 references** (last updated
+2026-12-26; 19 terms also record `variants` — alternate spellings, translations
 and the near-synonym they must not be confused with). Every term is cited;
 `unverified-report.py` reports **zero** unverified flags, as it should for a
 repo whose rule is "cited or not written".
@@ -78,8 +78,8 @@ Roughly, the terms cluster as:
 Each term declares the projects that use it (`projects[]`): `fsspx` 16, `tl` 9,
 `tariqa` 8, `fsp` 4, `rcc` 3, and 2 each for `tfp`, `grupopuebla` and
 `perennialism` — which doubles as a map of which project pulls hardest on the
-shared vocabulary. Note these are **project codes, not repo names**: `tl`,
-`fsp`, `tfp` and `grupopuebla` have no repo in the family yet.
+shared vocabulary. Each code is also the name of a repo under
+`cronologia/`, `tl`, `fsp`, `tfp` and `grupopuebla` included.
 
 [`KEYWORDS.md`](KEYWORDS.md) is the searchable index of all of the above — every
 term id, display name and recorded variant, generated from this dataset — plus
@@ -93,9 +93,10 @@ localize the visible text while the id stays fixed. The file makes no claims
 about the world — it lists strings so that sources, including hostile ones, can
 be found.
 
-References are mostly reference works and primary documents: 30 encyclopedia
-entries (24 Wikipedia EN, plus PT/ES and Britannica), 9 primary sources (mainly
-`vatican.va` and the 1983 Code of Canon Law), 2 academic and 2 official-site.
+References are mostly reference works and primary documents: 31 encyclopedia
+entries (25 Wikipedia EN, plus PT/ES and Britannica), 13 primary sources (mainly
+`vatican.va` and the 1983 Code of Canon Law), 4 academic, 4 official-site and
+1 news interview.
 That mix is appropriate for definitions and would not be for a chronology.
 
 ## What the site renders
@@ -116,7 +117,7 @@ That mix is appropriate for definitions and would not be for a chronology.
   disclaimer (`adr/0002`).
 - `docs/sitemap.xml` / `docs/robots.txt` — every route × locale with `hreflang`
   alternates.
-- **Preservation:** 41 of the 43 references carry an Internet Archive fallback
+- **Preservation:** 52 of the 53 references carry an Internet Archive fallback
   link rendered from `data/archives.json`; the weekly `wayback.yml` workflow
   tops that up in CI and `link-health.yml` reports rot into a single issue
   without ever touching the data. The build itself is network-free and works

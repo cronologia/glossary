@@ -191,8 +191,8 @@ This repo's own edges:
   link-health scripts and workflows (schema-adapted for `data/glossary.json`),
   the archived-fallback rendering in `build.js`, the skills at
   `.claude/skills/`, and the Python tools above. The build is network-free.
-- **The project repos** (`fsspx`, `tariqa`, `perennialism`, `rcc`, and the
-  out-of-scope `fsp`, `tl`, `celam`, `grupopuebla`, `tfp`) — they consume this
+- **The project repos** (`fsspx`, `tariqa`, `perennialism`, `rcc`,
+  `fsp`, `tl`, `celam`, `grupopuebla`, `tfp` and the other family sites) — they consume this
   repo, and the dependency is **one-way**: they write `[[term-id]]` markers in
   their prose and validate them offline against a **pinned vendored copy** of
   this repo's ids (`data/glossary-terms.json`, refreshed by their own
