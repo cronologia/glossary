@@ -2,12 +2,6 @@
   "generatedBy": "scripts/archive-refs.js",
   "updatedAt": "2026-12-26",
   "snapshots": {
-    "http://www.30giorni.it/articoli_id_9360_l3.htm": {
-      "refId": "castrillon-30giorni-2005",
-      "archiveUrl": "https://web.archive.org/web/20110809035526/http://www.30giorni.it/articoli_id_9360_l3.htm",
-      "timestamp": "20110809035526",
-      "checkedAt": "2026-12-26"
-    },
     "https://books.scielo.org/id/khwkr": {
       "refId": "keck-pt-1991",
       "archiveUrl": "https://web.archive.org/web/20261220085814/http://books.scielo.org/id/khwkr",
@@ -211,6 +205,12 @@
       "archiveUrl": "https://web.archive.org/web/20260714192610/https://pt.wikipedia.org/wiki/Teologia_da_liberta%C3%A7%C3%A3o",
       "timestamp": "20260714192610",
       "checkedAt": "2026-07-24"
+    },
+    "https://www.30giorni.it/articoli_id_9360_l3.htm": {
+      "refId": "castrillon-30giorni-2005",
+      "archiveUrl": "https://web.archive.org/web/20110809035526/http://www.30giorni.it/articoli_id_9360_l3.htm",
+      "timestamp": "20110809035526",
+      "checkedAt": "2026-12-26"
     },
     "https://www.britannica.com/topic/dhikr": {
       "refId": "britannica-dhikr",
