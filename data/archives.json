@@ -1,7 +1,19 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
+    "http://www.30giorni.it/articoli_id_9360_l3.htm": {
+      "refId": "castrillon-30giorni-2005",
+      "archiveUrl": "https://web.archive.org/web/20110809035526/http://www.30giorni.it/articoli_id_9360_l3.htm",
+      "timestamp": "20110809035526",
+      "checkedAt": "2026-12-26"
+    },
+    "https://books.scielo.org/id/khwkr": {
+      "refId": "keck-pt-1991",
+      "archiveUrl": "https://web.archive.org/web/20261220085814/http://books.scielo.org/id/khwkr",
+      "timestamp": "20261220085814",
+      "checkedAt": "2026-12-26"
+    },
     "https://en.wikipedia.org/wiki/Apostolic_nunciature": {
       "refId": "wikipedia-nunciature",
       "archiveUrl": "https://web.archive.org/web/20260711184956/https://en.wikipedia.org/wiki/Apostolic_nunciature",
@@ -55,6 +67,12 @@
       "archiveUrl": "https://web.archive.org/web/20251113041411/https://en.wikipedia.org/wiki/Maryamiyya_Order",
       "timestamp": "20251113041411",
       "checkedAt": "2026-07-24"
+    },
+    "https://en.wikipedia.org/wiki/Michel-Louis_Gu%C3%A9rard_des_Lauriers": {
+      "refId": "wikipedia-guerard",
+      "archiveUrl": "https://web.archive.org/web/20260926003043/https://en.wikipedia.org/wiki/Michel-Louis_Gu%C3%A9rard_des_Lauriers",
+      "timestamp": "20260926003043",
+      "checkedAt": "2026-12-26"
     },
     "https://en.wikipedia.org/wiki/Motu_proprio": {
       "refId": "wikipedia-motu-proprio",
@@ -146,6 +164,18 @@
       "timestamp": "20260113233729",
       "checkedAt": "2026-07-24"
     },
+    "https://etheses.durham.ac.uk/id/eprint/14819/": {
+      "refId": "foster-gutierrez-2023",
+      "archiveUrl": "https://web.archive.org/web/20260920120857/https://etheses.durham.ac.uk/id/eprint/14819/",
+      "timestamp": "20260920120857",
+      "checkedAt": "2026-12-26"
+    },
+    "https://fsspx.news/en/news/note-from-the-general-house-on-gravis-vulneris": {
+      "refId": "sspx-note-gravis-vulneris",
+      "archiveUrl": "https://web.archive.org/web/20261220114636/https://fsspx.news/en/news/note-from-the-general-house-on-gravis-vulneris",
+      "timestamp": "20261220114636",
+      "checkedAt": "2026-12-26"
+    },
     "https://global.oup.com/academic/product/traditionalism-9780197683767": {
       "refId": "sedgwick-traditionalism-2023",
       "archiveUrl": "https://web.archive.org/web/20260503113630/https://global.oup.com/academic/product/traditionalism-9780197683767",
@@ -157,6 +187,12 @@
       "archiveUrl": "https://web.archive.org/web/20230528133036/https://lexicon.cnr.it/ojs/index.php/LP/article/view/655",
       "timestamp": "20230528133036",
       "checkedAt": "2026-07-24"
+    },
+    "https://pt.wikipedia.org/wiki/Comunidades_Eclesiais_de_Base": {
+      "refId": "wikipedia-cebs-pt",
+      "archiveUrl": "https://web.archive.org/web/20261013171956/https://pt.wikipedia.org/wiki/Comunidades_Eclesiais_de_Base",
+      "timestamp": "20261013171956",
+      "checkedAt": "2026-12-26"
     },
     "https://pt.wikipedia.org/wiki/Foro_de_S%C3%A3o_Paulo": {
       "refId": "wikipedia-fsp-pt",
@@ -218,17 +254,47 @@
       "timestamp": "20261203102918",
       "checkedAt": "2026-12-07"
     },
+    "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html": {
+      "refId": "cic-1983-cann-747-755",
+      "archiveUrl": "https://web.archive.org/web/20261219181028/https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html",
+      "timestamp": "20261219181028",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib6-cann1311-1363_en.html": {
+      "refId": "cic-1983-cann-1311-1363",
+      "archiveUrl": "https://web.archive.org/web/20261204123943/https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib6-cann1311-1363_en.html",
+      "timestamp": "20261204123943",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html": {
       "refId": "benedict-2009-letter",
       "archiveUrl": "https://web.archive.org/web/20261130192843/https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html",
       "timestamp": "20261130192843",
       "checkedAt": "2026-12-07"
     },
+    "https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220714-motu-proprio-ad-charisma-tuendum.html": {
+      "refId": "ad-charisma-tuendum-2022",
+      "archiveUrl": "https://web.archive.org/web/20261224065657/https://www.vatican.va/content/francesco/en/motu_proprio/documents/20220714-motu-proprio-ad-charisma-tuendum.html",
+      "timestamp": "20261224065657",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.vatican.va/content/francesco/it/motu_proprio/documents/20230808-motu-proprio-prelature-personali.html": {
+      "refId": "mp-prelature-personali-2023",
+      "archiveUrl": "https://web.archive.org/web/20261121121158/https://www.vatican.va/content/francesco/it/motu_proprio/documents/20230808-motu-proprio-prelature-personali.html",
+      "timestamp": "20261121121158",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_02071988_ecclesia-dei.html": {
       "refId": "ecclesia-dei-1988",
       "archiveUrl": "https://web.archive.org/web/20261202204832/https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_02071988_ecclesia-dei.html",
       "timestamp": "20261202204832",
       "checkedAt": "2026-12-07"
+    },
+    "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dottrina-fede/documenti/ddf_20261125_gravis-vulneris.html": {
+      "refId": "gravis-vulneris-2026",
+      "archiveUrl": "https://web.archive.org/web/20261213015659/https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dottrina-fede/documenti/ddf_20261125_gravis-vulneris.html",
+      "timestamp": "20261213015659",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19840806_theology-liberation_en.html": {
       "refId": "libertatis-nuntius",
@@ -253,6 +319,12 @@
       "archiveUrl": "https://web.archive.org/web/20251201144057/https://www.vaticannews.va/en/pope/news/2019-02/pope-francis-lifts-sanctions-ernesto-cardenal.html",
       "timestamp": "20251201144057",
       "checkedAt": "2026-07-24"
+    },
+    "https://www.vaticannews.va/en/vatican-city/news/2026-07/holy-see-decrees-excommunication-lefebrians-consecrations.html": {
+      "refId": "vaticannews-decree-2026",
+      "archiveUrl": "https://web.archive.org/web/20261219210323/https://www.vaticannews.va/en/vatican-city/news/2026-07/holy-see-decrees-excommunication-lefebrians-consecrations.html",
+      "timestamp": "20261219210323",
+      "checkedAt": "2026-12-26"
     }
   }
 }
