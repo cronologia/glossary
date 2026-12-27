@@ -85,7 +85,7 @@ function loadFile(lang) {
     throw e;
   }
   try { return JSON.parse(text) || {}; } catch (e) {
-    throw new Error(`data/i18n/${lang}.json is not valid JSON (${e.message}). Nothing was written; repair the file first.`);
+    throw new Error(`data/i18n/${lang}.json is not valid JSON (${e.message}). It was left unchanged; repair it first.`);
   }
 }
 
@@ -162,6 +162,15 @@ function machineTranslate(texts, target) {
   });
 }
 
+/** Put the translations of `missing` into `cache`, batch by batch. */
+async function fill(cache, missing, translate, size = 20) {
+  for (let i = 0; i < missing.length; i += size) {
+    const chunk = missing.slice(i, i + size);
+    const translated = await translate(chunk);
+    chunk.forEach((src, j) => { cache[src] = translated[j]; });
+  }
+}
+
 async function run() {
   const args = process.argv.slice(2);
   const statsOnly = args.includes('--stats');
@@ -180,12 +189,7 @@ async function run() {
     if (statsOnly) continue;
     if (missing.length === 0) { writeCache(lang, cache, sources.length, false); continue; }
     try {
-      const BATCH = 20;
-      for (let i = 0; i < missing.length; i += BATCH) {
-        const chunk = missing.slice(i, i + BATCH);
-        const translated = await machineTranslate(chunk, lang);
-        chunk.forEach((src, j) => { cache[src] = translated[j]; });
-      }
+      await fill(cache, missing, (chunk) => machineTranslate(chunk, lang));
       writeCache(lang, cache, sources.length, true);
       console.log(`[${lang}] wrote cache (${Object.keys(cache).length}/${sources.length}).`);
     } catch (e) {
@@ -195,6 +199,8 @@ async function run() {
         writeCache(lang, cache, sources.length, false);
       } else {
         console.error(`[${lang}] translation failed:`, e.message);
+        // The batches that did arrive are paid for: keep them.
+        if (missing.some((s) => s in cache)) writeCache(lang, cache, sources.length, true);
         process.exitCode = 1;
       }
     }
